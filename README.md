@@ -1,3 +1,5 @@
+> 镜像自 [MeowRay/tesla-ble-proxy](https://github.com/MeowRay/tesla-ble-proxy)，原仓库更新由 GitHub Actions 自动同步。
+
 # Tesla BLE HTTP Proxy（OpenWrt 车载蓝牙中转扩展版）
 
 基于上游 [wimaha/TeslaBleHttpProxy](https://github.com/wimaha/TeslaBleHttpProxy)（基线 commit `edb47a0`）扩展的本地蓝牙 HTTP → BLE 特斯拉控车与车况查询代理，并附带面向 OpenWrt `aarch64` 节点的 procd 自启配置与交叉编译部署脚本（通过 Tailscale 内网监听，默认端口 `8099`）。
